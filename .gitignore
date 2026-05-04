@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+venv/
+payslips/
+token_cache.json
+payslip_data.csv
